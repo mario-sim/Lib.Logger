@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package >
+  <metadata>
+    <id>Lib.Logger</id>
+    <version>1.0.0</version>
+    <title>Logger</title>
+    <authors>mario-sim</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+    <!-- <icon>icon.png</icon> -->
+    <projectUrl>https://github.com/mario-sim/Lib.Logger/</projectUrl>
+    <description>Обертка для NLog c предопределенным форматом сообщений</description>
+    <releaseNotes>Summary of changes made in this release of the package.</releaseNotes>
+    <copyright>TEC</copyright>
+    <tags>nlog_user</tags>
+  </metadata>
+</package>
